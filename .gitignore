@@ -12,7 +12,6 @@ yarn-error.log*
 jspm_packages/
 
 # .env file containing sensitive information
-.env
 
 # npm package-lock file, sometimes not necessary to commit
 package-lock.json
@@ -23,7 +22,6 @@ yarn.lock
 Thumbs.db
 
 # IDE and editor directories
-.vscode/
 .idea/
 
 # Optional directories for coverage reports
@@ -35,3 +33,4 @@ build/
 
 # Miscellaneous
 *.tgz
+config.bat
